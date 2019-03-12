@@ -27,3 +27,15 @@ Should the plugin use local banning or ban via SourceBans?
 Default Value: 15
 
 The ban duration in minutes.
+
+* **sm_cv_cancelvote**
+
+Default Value: 1
+
+Cancel pending votes when the server changes level?
+
+* **sm_cv_debug**
+
+Default Value: 0
+
+Enables debug mode. Logs additional information, useful if you're having issue with the plugin.
